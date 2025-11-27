@@ -1,0 +1,7 @@
+{
+  "name": "Ashok Personal Task Management",
+  "description": "A fully functional, AI-powered personal task manager with Telegram integration, voice input, and smart scheduling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
